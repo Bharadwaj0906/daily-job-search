@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "total": 49,
+  "date": "2026-12-05",
+  "total": 38,
   "jobs": [
     {
       "title": "New Grad Software Engineer \u2014 Hardware Data Systems",
@@ -10,28 +10,6 @@
       "source": "JobLeads",
       "posted": "N/A",
       "url": "https://www.jobleads.com/us/job/new-grad-software-engineer-hardware-data-systems--town-of-texas--e7b222bb62d820812c1f0370b69651421",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Junior Data Scientist at SynergisticIT United States",
-      "company": "SynergisticIT",
-      "location": "Ypsilanti, Michigan",
-      "remote": false,
-      "source": "MagnetFactory.com",
-      "posted": "N/A",
-      "url": "https://www.magnetfactory.com/wp-job/job/junior-data-scientist-at-synergisticit-united-states-V05YOVVrRFVkRExxUkIycnVDUFk1eEkza2c9PQ==",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Remote Data Scientist/Analyst (Entry/Junior Level) at SynergisticIT United States",
-      "company": "SynergisticIT",
-      "location": "Tyler, Texas",
-      "remote": false,
-      "source": "Igvltd.com",
-      "posted": "N/A",
-      "url": "https://igvltd.com/vacancy/job/remote-data-scientist-analyst-entry-junior-level-at-synergisticit-united-states-YUhqUi9TOHU4MnZHMEhuZUwwdjg5T1VJbFE9PQ==",
       "salary": "Not listed",
       "sponsorship": "yes"
     },
@@ -69,17 +47,6 @@
       "sponsorship": "yes"
     },
     {
-      "title": "Junior Data Scientist with data analyst BI",
-      "company": "SynergisticIT",
-      "location": ", West Virginia",
-      "remote": false,
-      "source": "Talent.com",
-      "posted": "N/A",
-      "url": "https://www.talent.com/view?id=648705090665578739",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
       "title": "Early Career Business Analyst",
       "company": "Gainwell Technologies",
       "location": "",
@@ -102,46 +69,24 @@
       "sponsorship": "yes"
     },
     {
-      "title": "Product Analyst/JR. Scrum Master",
-      "company": "Davies",
-      "location": "",
-      "remote": false,
-      "source": "Davies Careers",
-      "posted": "N/A",
-      "url": "https://davies.pinpointhq.com/en/postings/fb53a104-ec49-4d1d-ad17-23655650079c",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Data Analyst job at QGenda in Atlanta, GA or US National",
-      "company": "QGenda",
-      "location": "",
-      "remote": false,
-      "source": "Remote Jobs | CareerNiq",
-      "posted": "N/A",
-      "url": "https://careerniq.social-networking.me/remote-jobs/data-analyst-job-at-qgenda-in-atlanta-ga-or-us-national-2",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Senior Data Analyst: Elevate Operations & Insights",
-      "company": "LE2203 Newrez LLC - Servicing",
-      "location": "Coppell, Texas",
+      "title": "Artificial Intelligence Engineer",
+      "company": "HTD Resources, LLC",
+      "location": ", Georgia",
       "remote": false,
       "source": "JobLeads",
       "posted": "N/A",
-      "url": "https://www.jobleads.com/us/job/senior-data-analyst-elevate-operations-insights--coppell--ede1c6e528322d377c54f8c7fab50ff42",
+      "url": "https://www.jobleads.com/us/job/artificial-intelligence-engineer--georgia--e7fb88b3bdef60cbe36030baa51fafaf0",
       "salary": "Not listed",
       "sponsorship": "yes"
     },
     {
-      "title": "Machine Learning Platform Engineer - AI Trainer",
-      "company": "DataAnnotation",
-      "location": "",
+      "title": "Junior Developer \u2014 AI Harness Development",
+      "company": "BAE Systems",
+      "location": "McLean, Virginia",
       "remote": false,
-      "source": "LinkedIn",
+      "source": "BAE Systems",
       "posted": "N/A",
-      "url": "https://www.linkedin.com/jobs/view/machine-learning-platform-engineer-ai-trainer-at-dataannotation-4497833801",
+      "url": "https://jobs.baesystems.com/global/en/job/129994BR/Junior-Developer-%E2%80%94-AI-Harness-Development",
       "salary": "Not listed",
       "sponsorship": "yes"
     },
@@ -157,13 +102,13 @@
       "sponsorship": "yes"
     },
     {
-      "title": "Junior Developer \u2014 AI Harness Development",
-      "company": "BAE Systems",
-      "location": "McLean, Virginia",
+      "title": "Machine Learning Platform Engineer - AI Trainer",
+      "company": "DataAnnotation",
+      "location": "",
       "remote": false,
-      "source": "BAE Systems",
+      "source": "LinkedIn",
       "posted": "N/A",
-      "url": "https://jobs.baesystems.com/global/en/job/129994BR/Junior-Developer-%E2%80%94-AI-Harness-Development",
+      "url": "https://www.linkedin.com/jobs/view/machine-learning-platform-engineer-ai-trainer-at-dataannotation-4497833801",
       "salary": "Not listed",
       "sponsorship": "yes"
     },
@@ -201,72 +146,6 @@
       "sponsorship": "yes"
     },
     {
-      "title": "(USA) Staff, Software Engineer- AI/ML Platform & Knowledge Systems",
-      "company": "Walmart",
-      "location": "Rogers, Arkansas",
-      "remote": false,
-      "source": "ZipRecruiter",
-      "posted": "N/A",
-      "url": "https://www.ziprecruiter.com/c/walmart/Job/(USA)-Staff,-Software-Engineer-AI-ML-Platform-&-Knowledge-Systems/-in-Rogers,AR?jid=261793f75effb964",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Software Engineer, AI Perception",
-      "company": "Agility Robotics",
-      "location": "Fremont, California",
-      "remote": false,
-      "source": "Ladders",
-      "posted": "N/A",
-      "url": "https://www.theladders.com/job/software-engineer-ai-perception-agilityrobotics-fremont-ca_90112436",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Software Engineer New Grad - Computing Platform",
-      "company": "XPENG Motors",
-      "location": "Santa Clara, California",
-      "remote": false,
-      "source": "JobLeads",
-      "posted": "N/A",
-      "url": "https://www.jobleads.com/us/job/software-engineer-new-grad-computing-platform--santa-clara--e99e1cc8a11d8c6f3da2939050845c16d",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "AI Developer",
-      "company": "CareSource",
-      "location": "",
-      "remote": false,
-      "source": "Jobgether",
-      "posted": "N/A",
-      "url": "https://jobgether.com/offer/6b0fd79c1870ab7f4ce9cdf7-ai-developer",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "AI/ML Engineer",
-      "company": "Commence",
-      "location": ", Kansas",
-      "remote": false,
-      "source": "Talent.com",
-      "posted": "N/A",
-      "url": "https://www.talent.com/view?id=648621043197875899",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
-      "company": "Smartsheet",
-      "location": "",
-      "remote": false,
-      "source": "Jobgether",
-      "posted": "N/A",
-      "url": "https://jobgether.com/offer/6b0f913b1870ab7f4ce882b7-sr.-software-engineer-ii-ai-experience-remote-eligible",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
       "title": "Senior Machine Learning Engineer, Knowledge Layer",
       "company": "FDE Times",
       "location": ", Indiana",
@@ -274,6 +153,28 @@
       "source": "LinkedIn",
       "posted": "N/A",
       "url": "https://www.linkedin.com/jobs/view/senior-machine-learning-engineer-knowledge-layer-at-fde-times-4495723811",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "AI Engineer 4 (Vision model (VLM) customization experience)",
+      "company": "Capital One",
+      "location": "Pimmit Hills, Virginia",
+      "remote": false,
+      "source": "Adzuna",
+      "posted": "N/A",
+      "url": "https://www.adzuna.com/details/5988659755",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Principal, AI Solutions \u2013 Enterprise AI & Forward-Deployed Engineering - 1858",
+      "company": "PlacingIT",
+      "location": "Reston, Virginia",
+      "remote": false,
+      "source": "Talent.com",
+      "posted": "N/A",
+      "url": "https://www.talent.com/view?id=648773650483446003",
       "salary": "Not listed",
       "sponsorship": "yes"
     },
@@ -289,13 +190,13 @@
       "sponsorship": "yes"
     },
     {
-      "title": "Principal AI Application Operations Engineer",
-      "company": "GE Vernova",
-      "location": "Niskayuna, New York",
+      "title": "Principal AI Systems Developer",
+      "company": "InterSystems",
+      "location": "Boston, Massachusetts",
       "remote": false,
-      "source": "Careers At GE Vernova",
+      "source": "LinkedIn",
       "posted": "N/A",
-      "url": "https://careers.gevernova.com/principal-ai-application-operations-engineer/job/R5050853",
+      "url": "https://www.linkedin.com/jobs/view/principal-ai-systems-developer-at-intersystems-4498194274",
       "salary": "Not listed",
       "sponsorship": "yes"
     },
@@ -311,24 +212,101 @@
       "sponsorship": "yes"
     },
     {
-      "title": "Senior AI Infrastructure Software Engineer - DGX Cloud",
-      "company": "NVIDIA",
-      "location": "",
+      "title": "Software Engineer - AI Systems & Network Operations (6438C)",
+      "company": "University of California, Berkeley",
+      "location": "Berkeley, California",
       "remote": false,
-      "source": "Jobgether",
+      "source": "Talents By Vaia",
       "posted": "N/A",
-      "url": "https://jobgether.com/offer/6b0fc96b1870ab7f4ce99f50-senior-ai-infrastructure-software-engineer---dgx-cloud",
+      "url": "https://talents.vaia.com/companies/university-of-california-berkeley/berkeley/software-engineer-ai-systems-network-operations-6438c-berkeleyseismological-lab-90248-268764744/",
       "salary": "Not listed",
       "sponsorship": "yes"
     },
     {
-      "title": "New Grad ML Engineer at Quora - LLM & AI Safety Role",
-      "company": "Quora",
-      "location": "",
+      "title": "Machine Learning Software Engineer 1",
+      "company": "Crowe Advisory LLC",
+      "location": "Washington, District of Columbia",
+      "remote": false,
+      "source": "Career At Crowe",
+      "posted": "N/A",
+      "url": "https://careers.crowe.com/job/CROCROUSR71006EXTERNALENUS/Machine-Learning-Software-Engineer-1",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "AIML Engineer",
+      "company": "Commence",
+      "location": "Virginia Beach, Virginia",
+      "remote": false,
+      "source": "Talent.com",
+      "posted": "N/A",
+      "url": "https://www.talent.com/view?id=648832429824612027",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Staff ML/AI Platform Engineer (Databricks)",
+      "company": "Curinos Inc",
+      "location": "New York, New York",
+      "remote": false,
+      "source": "ZipRecruiter",
+      "posted": "N/A",
+      "url": "https://www.ziprecruiter.com/c/curinos/Job/Staff-ML-AI-Platform-Engineer-(Databricks)/-in-New-York,NY?jid=c4a0400dc4a9fc79",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Lead Software Engineer, Actuarial AI & Cloud Platforms",
+      "company": "Transamerica",
+      "location": "Philadelphia, Pennsylvania",
+      "remote": false,
+      "source": "Talent.com",
+      "posted": "N/A",
+      "url": "https://www.talent.com/view?id=648819823885421645",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "AI Researcher II (Intern) - United States",
+      "company": "Cisco",
+      "location": "Milpitas, California",
+      "remote": false,
+      "source": "Cisco Careers",
+      "posted": "N/A",
+      "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2032589EXTERNALENGLOBAL/AI-Researcher-II-Intern-United-States",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Senior Computer Vision / Machine Learning Engineer",
+      "company": "BWX Technologies, Inc.",
+      "location": "Barberton, Ohio",
+      "remote": false,
+      "source": "ZipRecruiter",
+      "posted": "N/A",
+      "url": "https://www.ziprecruiter.com/c/bwx-technologies/Job/Senior-Computer-Vision-Machine-Learning-Engineer/-in-Barberton,OH?jid=85ea2c42c588d681",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Junior AI Specialist",
+      "company": "Stoneridge",
+      "location": "Detroit, Michigan",
       "remote": false,
       "source": "JobLeads",
       "posted": "N/A",
-      "url": "https://www.jobleads.com/us/job/new-grad-ml-engineer-at-quora-llm-ai-safety-role--united-states--e96af303da0e7e0779eb62de7536dcd9a",
+      "url": "https://www.jobleads.com/us/job/junior-ai-specialist--detroit--e87446be8ad71af5b41e1e615718c55b0",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "AI & Software Engineer Intern - Paid & Hybrid at New Grad Bellevue, WA",
+      "company": "New Grad",
+      "location": "Bellevue, Washington",
+      "remote": false,
+      "source": "Direct Development",
+      "posted": "N/A",
+      "url": "https://directdevelopmentpr.com/office/job/ai-software-engineer-intern-paid-hybrid-at-new-grad-bellevue-wa-dHJjOHEyOEtNYlczdmRrbTJLcGNpMWd5d0E9PQ==",
       "salary": "Not listed",
       "sponsorship": "unknown"
     },
@@ -344,17 +322,6 @@
       "sponsorship": "unknown"
     },
     {
-      "title": "Frontend Engineer, New Grad \u2014 Remote & Growth",
-      "company": "Bask Health",
-      "location": "",
-      "remote": false,
-      "source": "JobLeads",
-      "posted": "N/A",
-      "url": "https://www.jobleads.com/us/job/frontend-engineer-new-grad-remote-growth--united-states--e743a57c1d2ca359cd12714563611b64e",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
       "title": "Junior Data Analyst",
       "company": "Churchill Downs Incorporated",
       "location": "Louisville, Kentucky",
@@ -366,68 +333,13 @@
       "sponsorship": "unknown"
     },
     {
-      "title": "Remote Junior Data Pipeline Analyst | SQL & Python",
-      "company": "HiredBuddy",
-      "location": "",
+      "title": "Data Analyst Apprentice: Build Insights & Apps",
+      "company": "Military, Veterans and Diverse Job Seekers",
+      "location": "Camp Springs, Maryland",
       "remote": false,
       "source": "JobLeads",
       "posted": "N/A",
-      "url": "https://www.jobleads.com/us/job/remote-junior-data-pipeline-analyst-sql-python--united-states--e851fb53a2b6ff8d3a8aa41216fc9d728",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Junior Data Analyst - Remote, No Experience Necessary",
-      "company": "Remote Writer Global",
-      "location": "Akron, Ohio",
-      "remote": false,
-      "source": "Remote Writer Global",
-      "posted": "N/A",
-      "url": "https://www.remotewriterglobal.com/junior-data-analyst-remote-no-experience-necessary/",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Entry-Level Operations & Workforce Data Analyst, Fontana",
-      "company": "Western Post US",
-      "location": "Fontana, California",
-      "remote": false,
-      "source": "JobLeads",
-      "posted": "N/A",
-      "url": "https://www.jobleads.com/us/job/entry-level-operations-workforce-data-analyst-fontana--fontana--e99e5d719587476de55d2e6ae3b07d464",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Jr. Data Analyst",
-      "company": "CARDATA",
-      "location": ", California",
-      "remote": false,
-      "source": "JobLeads",
-      "posted": "N/A",
-      "url": "https://www.jobleads.com/us/job/jr-data-analyst--california--e251fc5a04b75f0571732455eafede4d5",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Renewable Energy Analyst (Entry-Level)",
-      "company": "Renewable Careers",
-      "location": "Jersey City, New Jersey",
-      "remote": false,
-      "source": "LinkedIn",
-      "posted": "N/A",
-      "url": "https://www.linkedin.com/jobs/view/renewable-energy-analyst-entry-level-at-renewable-careers-4497808970",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Junior Clinical Applications Analyst \u2013 Epic IT",
-      "company": "LE0010 Stanford Health Care",
-      "location": "Palo Alto, California",
-      "remote": false,
-      "source": "JobLeads",
-      "posted": "N/A",
-      "url": "https://www.jobleads.com/us/job/junior-clinical-applications-analyst-epic-it--palo-alto--e26aa99cc8b9fdada8b5fefa2d1935cd0",
+      "url": "https://www.jobleads.com/us/job/data-analyst-apprentice-build-insights-apps--camp-springs--ecdc66fe3b3e5261d3957e257f86ca416",
       "salary": "Not listed",
       "sponsorship": "unknown"
     },
@@ -443,50 +355,6 @@
       "sponsorship": "unknown"
     },
     {
-      "title": "Senior Data Analyst, Client Support (Remote)",
-      "company": "Navitus Health Solutions, LLC",
-      "location": "",
-      "remote": false,
-      "source": "JobLeads",
-      "posted": "N/A",
-      "url": "https://www.jobleads.com/us/job/senior-data-analyst-client-support-remote--illinois--e664a2b2fc05a3e4629c25d036e0ccd8e",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Entry-Level AI/ML Engineer \u2014 Build Intelligent Solutions",
-      "company": "Tech Consulting",
-      "location": "Phoenix, Arizona",
-      "remote": false,
-      "source": "JobLeads",
-      "posted": "N/A",
-      "url": "https://www.jobleads.com/us/job/entry-level-ai-ml-engineer-build-intelligent-solutions--phoenix--e82d8e8813897ef5f69856e66afd4ac84",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Junior AI Engineer \u2013 Python and Deep LearningData engineer",
-      "company": "SynergisticIT",
-      "location": "Kansas City, Missouri",
-      "remote": false,
-      "source": "Talent.com",
-      "posted": "N/A",
-      "url": "https://www.talent.com/view?id=648677089649626189",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Autonomy Software Engineer II (New Grad)",
-      "company": "Shield",
-      "location": "Arlington, Virginia",
-      "remote": false,
-      "source": "JobLeads",
-      "posted": "N/A",
-      "url": "https://www.jobleads.com/us/job/autonomy-software-engineer-ii-new-grad--arlington--e996206f1c4f75da2562572a9695ac961",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
       "title": "Software Engineer, AI",
       "company": "Constellation",
       "location": "Chicago, Illinois",
@@ -498,37 +366,48 @@
       "sponsorship": "unknown"
     },
     {
+      "title": "AI Research Scientist, New Grad \u2013 Agents & Reinforcement Learning",
+      "company": "Snowflake",
+      "location": "Bellevue, Washington",
+      "remote": false,
+      "source": "Snowflake Careers",
+      "posted": "N/A",
+      "url": "https://careers.snowflake.com/us/en/job/SNCOUSCBB9E570D9304DD1A91D14EE0C952429EXTERNALENUS1BAD12DFF443426F9D09E96FC780D698/AI-Research-Scientist-New-Grad-Agents-Reinforcement-Learning",
+      "salary": "Not listed",
+      "sponsorship": "unknown"
+    },
+    {
       "title": "Applied Scientific AI & Machine Learning Internship",
       "company": "Space Dynamics Laboratory",
-      "location": "Albuquerque, New Mexico",
-      "remote": false,
-      "source": "Space Dynamics Laboratory - Career Page - JazzHR",
-      "posted": "N/A",
-      "url": "https://spacedynamicslaboratory.applytojob.com/apply/12Ad71yAJ9/Applied-Scientific-AI-Machine-Learning-Internship",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Machine Learning Engineer  (World Models, Robot Learning, Reinforcement Learning)",
-      "company": "Path Robotics",
-      "location": "Columbus, Ohio",
-      "remote": false,
-      "source": "LinkedIn",
-      "posted": "N/A",
-      "url": "https://www.linkedin.com/jobs/view/machine-learning-engineer-world-models-robot-learning-reinforcement-learning-at-path-robotics-4497653229",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Junior Forward Deployed AI Engineer - AI/ML & Data Track - Remote - USA",
-      "company": "FullStack",
       "location": "",
+      "remote": false,
+      "source": "ZipRecruiter",
+      "posted": "N/A",
+      "url": "https://www.ziprecruiter.com/c/space-dynamics-laboratory/Job/Applied-Scientific-AI-&-Machine-Learning-Internship/-in-Ca%C3%B1ada-Village,NM?jid=d123f31115c15c24",
+      "salary": "Not listed",
+      "sponsorship": "unknown"
+    },
+    {
+      "title": "Staff Engineer, Propulsion",
+      "company": "Shield AI",
+      "location": "Arlington, Virginia",
+      "remote": false,
+      "source": "Talent.com",
+      "posted": "N/A",
+      "url": "https://www.talent.com/view?id=648788908020405947",
+      "salary": "Not listed",
+      "sponsorship": "unknown"
+    },
+    {
+      "title": "Staff Software Engineer \u2014 AI-Native, Remote Cross-Team Leader",
+      "company": "Pathstream",
+      "location": ", Oregon",
       "remote": false,
       "source": "JobLeads",
       "posted": "N/A",
-      "url": "https://www.jobleads.com/us/job/junior-forward-deployed-ai-engineer-ai-ml-data-track-remote-usa--salem--e96aa87448f92b42612d1ac03bdb1077c",
+      "url": "https://www.jobleads.com/us/job/staff-software-engineer-ai-native-remote-cross-team-leader--oregon--ec69f236ca008ecf5f8d4dc8c794100d4",
       "salary": "Not listed",
-      "sponsorship": "no"
+      "sponsorship": "unknown"
     },
     {
       "title": "AI Applications Engineer",
