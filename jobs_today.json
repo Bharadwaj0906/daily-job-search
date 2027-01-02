@@ -1,7 +1,29 @@
 {
-  "date": "2027-01-01",
-  "total": 71,
+  "date": "2027-01-02",
+  "total": 28,
   "jobs": [
+    {
+      "title": "Entry-Level AI",
+      "company": "PCS Global Tech",
+      "location": "San Diego, California",
+      "remote": false,
+      "source": "Trabajo.org",
+      "posted": "2027-01-01",
+      "url": "https://us.trabajo.org/job-5190-2317541c7b29fff0949c7ea61161959a",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Smoothstack",
+      "location": "Rose Hill, Virginia",
+      "remote": false,
+      "source": "LinkedIn",
+      "posted": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/software-engineer-at-smoothstack-4507835317",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
     {
       "title": "AI Agentic Software Engineer",
       "company": "Trimble",
@@ -14,24 +36,24 @@
       "sponsorship": "yes"
     },
     {
-      "title": "LLM Engineer",
-      "company": "Avance Consulting",
-      "location": "New York, New York",
+      "title": "Junior data analyst/Machine learning engineer",
+      "company": "SynergisticIT",
+      "location": "Oakland, California",
       "remote": false,
-      "source": "Lensa",
-      "posted": "2027-01-01",
-      "url": "https://lensa.com/job-v1/avance-consulting/new-york-ny/information-engineer/8cfa270f8ad3e25148814de32d60cbcc",
+      "source": "BeBee",
+      "posted": "2026-12-31",
+      "url": "https://bebee.com/us/jobs/junior-data-analyst-machine-learning-engineer-synergisticit-oakland--ss-us-ufef7e",
       "salary": "Not listed",
-      "sponsorship": "unknown"
+      "sponsorship": "yes"
     },
     {
-      "title": "Software Engineer",
-      "company": "Smoothstack",
-      "location": "Rose Hill, Virginia",
+      "title": "Entry Level Data Scientist",
+      "company": "SynergisticIT",
+      "location": "Gainesville, Florida",
       "remote": false,
-      "source": "LinkedIn",
+      "source": "BeBee",
       "posted": "2026-12-31",
-      "url": "https://www.linkedin.com/jobs/view/software-engineer-at-smoothstack-4507835317",
+      "url": "https://bebee.com/us/jobs/entry-level-data-scientist-synergisticit-32611--ss-us-5iz20z",
       "salary": "Not listed",
       "sponsorship": "yes"
     },
@@ -47,6 +69,17 @@
       "sponsorship": "yes"
     },
     {
+      "title": "Junior data scientist/ entry level Java developer",
+      "company": "SynergisticIT",
+      "location": ", Colorado",
+      "remote": false,
+      "source": "BeBee",
+      "posted": "2026-12-31",
+      "url": "https://bebee.com/us/jobs/junior-data-scientist-entry-level-java-developer-synergisticit-tempe--ss-us-1jngykh",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
       "title": "Entry level data scientist / data analyst",
       "company": "SynergisticIT",
       "location": ", Missouri",
@@ -54,17 +87,6 @@
       "source": "BeBee",
       "posted": "2026-12-31",
       "url": "https://bebee.com/us/jobs/entry-level-data-scientist-data-analyst-synergisticit-kanas-city--ss-us-u70hwz",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Java spring boot Developer / Entry level Data Scientist Remote",
-      "company": "SynergisticIT",
-      "location": "",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/java-spring-boot-developer-entry-level-data-scientist-remote-synergisticit-farmington--ss-us-16a2h3y",
       "salary": "Not listed",
       "sponsorship": "yes"
     },
@@ -80,24 +102,13 @@
       "sponsorship": "yes"
     },
     {
-      "title": "Junior Level Programmer/Data Analyst/Scientist/Python Developer/Big Data Engineer",
+      "title": "Entry/Junior Level Data Scientist/Python Programmer (Remote)",
       "company": "SynergisticIT",
-      "location": "New York, New York",
-      "remote": false,
+      "location": "",
+      "remote": true,
       "source": "BeBee",
       "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/junior-level-programmer-data-analyst-scientist-python-developer-big-data-engineer-synergisticit-new---ss-us-1f1d6cl",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Junior Data scientist/full stack Developer-remote",
-      "company": "SynergisticIT",
-      "location": "New Haven, Connecticut",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/junior-data-scientist-full-stack-developer-remote-synergisticit-new-haven--ss-us-1r67b11",
+      "url": "https://bebee.com/us/jobs/entry-junior-level-data-scientist-python-programmer-remote-synergisticit-el-monte--ss-us-zl8c4s",
       "salary": "Not listed",
       "sponsorship": "yes"
     },
@@ -113,6 +124,39 @@
       "sponsorship": "yes"
     },
     {
+      "title": "Junior Data scientist/full stack Developer-remote",
+      "company": "SynergisticIT",
+      "location": "New Haven, Connecticut",
+      "remote": false,
+      "source": "BeBee",
+      "posted": "2026-12-31",
+      "url": "https://bebee.com/us/jobs/junior-data-scientist-full-stack-developer-remote-synergisticit-new-haven--ss-us-1r67b11",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Junior level data scientists",
+      "company": "SynergisticIT",
+      "location": ", Texas",
+      "remote": false,
+      "source": "BeBee",
+      "posted": "2026-12-31",
+      "url": "https://bebee.com/us/jobs/junior-level-data-scientists-synergisticit-texas-united-states--ss-us-x1eob0",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Entry Level Data Scientist/Analyst",
+      "company": "SynergisticIT",
+      "location": "Colorado Springs, Colorado",
+      "remote": false,
+      "source": "BeBee",
+      "posted": "2026-12-31",
+      "url": "https://bebee.com/us/jobs/entry-level-data-scientist-analyst-synergisticit-colorado-springs--ss-us-1k971y0",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
       "title": "Junior java programmer with spring data /docker/ entry level data scientist with",
       "company": "SynergisticIT",
       "location": "Newark, New Jersey",
@@ -124,13 +168,24 @@
       "sponsorship": "yes"
     },
     {
-      "title": "Entry Level Data Analyst",
+      "title": "Junior Data Scientist (REMOTE)",
       "company": "SynergisticIT",
-      "location": "Ackworth, Iowa",
+      "location": "",
+      "remote": true,
+      "source": "BeBee",
+      "posted": "2026-12-31",
+      "url": "https://bebee.com/us/jobs/junior-data-scientist-remote-synergisticit-college-station--ss-us-2egzkt",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Entry level data analyst with power Bi/ java software developer",
+      "company": "SynergisticIT",
+      "location": "Troy, Michigan",
       "remote": false,
       "source": "BeBee",
       "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/entry-level-data-analyst-synergisticit-ackworth--ss-us-cqyynr",
+      "url": "https://bebee.com/us/jobs/entry-level-data-analyst-with-power-bi-java-software-developer-synergisticit-troy--ss-us-6nrqrj",
       "salary": "Not listed",
       "sponsorship": "yes"
     },
@@ -146,138 +201,6 @@
       "sponsorship": "yes"
     },
     {
-      "title": "Entry level data analyst with power Bi/ java software developer",
-      "company": "SynergisticIT",
-      "location": "Troy, Michigan",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/entry-level-data-analyst-with-power-bi-java-software-developer-synergisticit-troy--ss-us-6nrqrj",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Entry level data analyst/Java Backend developer",
-      "company": "SynergisticIT",
-      "location": ", Massachusetts",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/entry-level-data-analyst-java-backend-developer-synergisticit-cambridge--ss-us-1mogfaq",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Junior Business & Data Analyst",
-      "company": "JB Harris Transport and Logistics",
-      "location": "Newnan, Georgia",
-      "remote": false,
-      "source": "Jobright",
-      "posted": "2026-12-30",
-      "url": "https://jobright.ai/jobs/info/6b35340d54de026ba79fa730?visit=data-analyst%2C-data-analytics-jobs-in-united-states",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Junior Data Analyst (Remote)",
-      "company": "SynergisticIT",
-      "location": "",
-      "remote": true,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/junior-data-analyst-remote-synergisticit-jersey-city--ss-us-4uk3tk",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Data Analyst/Engineer - Junior/Entry",
-      "company": "SynergisticIT",
-      "location": ", Massachusetts",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/data-analyst-engineer-junior-entry-synergisticit-cambridge--ss-us-yq9uas",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Data Analyst (Junior)",
-      "company": "SynergisticIT",
-      "location": "New York, New York",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/data-analyst-junior-synergisticit-new-york-city--ss-us-r2adb9",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Junior Data Scientist /Data Analyst with power bi/ Java Git programmer",
-      "company": "SynergisticIT",
-      "location": ", Nevada",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/junior-data-scientist-data-analyst-with-power-bi-java-git-programmer-synergisticit-nevada--ss-us-7lu339",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Junior Data Analyst-Remote",
-      "company": "SynergisticIT",
-      "location": "Cheyenne, Wyoming",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/junior-data-analyst-remote-synergisticit-cheyenne--ss-us-ea6kgr",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Junior data analyst /Jr Java aws Developer-remote",
-      "company": "SynergisticIT",
-      "location": "Mountain View, California",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/junior-data-analyst-jr-java-aws-developer-remote-synergisticit-mountain-view--ss-us-d1httx",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Junior Data Scientist",
-      "company": "SynergisticIT",
-      "location": ", Minnesota",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/junior-data-scientist-synergisticit-essex--ss-us-q53mkl",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Machine Learning Engineer/Data Scientist/Analyst - Junior Level",
-      "company": "SynergisticIT",
-      "location": "Aurora, Illinois",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/machine-learning-engineer-data-scientist-analyst-junior-level-synergisticit-aurora--ss-us-17e39mm",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Manager, Business Analysis And Insights",
-      "company": "Vizio",
-      "location": "Rosemead, California",
-      "remote": false,
-      "source": "ZipRecruiter",
-      "posted": "2026-12-29",
-      "url": "https://www.ziprecruiter.com/c/Vizio/Job/(USA)-Manager,-Business-Analysis-And-Insights/-in-Rosemead,CA?jid=13085ca9cd355f62",
-      "salary": "$84,000 - $156,000 YEAR",
-      "sponsorship": "yes"
-    },
-    {
       "title": "Entry Level Machine Learning Engineer",
       "company": "SynergisticIT",
       "location": "Georgetown, Delaware",
@@ -285,6 +208,17 @@
       "source": "BeBee",
       "posted": "2026-12-31",
       "url": "https://bebee.com/us/jobs/entry-level-machine-learning-engineer-synergisticit-georgetown--ss-us-1t46wy",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Junior Machine learning/AI engineer/Software Developer",
+      "company": "SynergisticIT",
+      "location": "Enterprise, Nevada",
+      "remote": false,
+      "source": "BeBee",
+      "posted": "2026-12-31",
+      "url": "https://bebee.com/us/jobs/junior-machine-learning-ai-engineer-software-developer-synergisticit-enterprise--ss-us-djctm4",
       "salary": "Not listed",
       "sponsorship": "yes"
     },
@@ -300,224 +234,48 @@
       "sponsorship": "yes"
     },
     {
-      "title": "Junior Machine Learning Engineer",
+      "title": "Data Scientist/Engineer/Analyst - Entry/Junior Level",
+      "company": "SynergisticIT",
+      "location": ", California",
+      "remote": false,
+      "source": "BeBee",
+      "posted": "2026-12-31",
+      "url": "https://bebee.com/us/jobs/data-scientist-engineer-analyst-entry-junior-level-synergisticit-silicon-valley--ss-us-1h7b1h",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Junior AI Research Scientist",
+      "company": "SynergisticIT",
+      "location": "Burlington, North Carolina",
+      "remote": false,
+      "source": "BeBee",
+      "posted": "2026-12-31",
+      "url": "https://bebee.com/us/jobs/junior-ai-research-scientist-synergisticit-north-carolina-27215-united-states--ss-us-1vb5wb6",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Entry Level Java/DevOps Developer",
+      "company": "SynergisticIT",
+      "location": "Shreveport, Louisiana",
+      "remote": false,
+      "source": "BeBee",
+      "posted": "2026-12-31",
+      "url": "https://bebee.com/us/jobs/entry-level-java-devops-developer-synergisticit-shreveport--ss-us-jlcuax",
+      "salary": "Not listed",
+      "sponsorship": "yes"
+    },
+    {
+      "title": "Entry-Level Web Developer",
       "company": "SynergisticIT",
       "location": "North Las Vegas, Nevada",
       "remote": false,
       "source": "BeBee",
       "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/junior-machine-learning-engineer-synergisticit-north-las-vegas--ss-us-13apu7l",
+      "url": "https://bebee.com/us/jobs/entry-level-web-developer-synergisticit-north-las-vegas--ss-us-994hgj",
       "salary": "Not listed",
       "sponsorship": "yes"
-    },
-    {
-      "title": "Junior/Entry Level Software Developer",
-      "company": "SynergisticIT",
-      "location": "Seattle, Washington",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/junior-entry-level-software-developer-synergisticit-seattle--ss-us-1odzbmy",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Entry Level POowerBI Developer",
-      "company": "SynergisticIT",
-      "location": "Modesto, California",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/entry-level-poowerbi-developer-synergisticit-modesto--ss-us-p0u13i",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Sr AI/ML Engineer",
-      "company": "Triunity Software",
-      "location": "Woodbridge Township, New Jersey",
-      "remote": false,
-      "source": "Monster",
-      "posted": "2026-12-30",
-      "url": "https://www.monster.com/job-openings/sr-ai-ml-engineer-avenel-nj--8f2f9aaa-b6da-43d1-be18-6d7458811c90",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Staff Software Engineer - AI/ML Platform",
-      "company": "Fanatics Commerce",
-      "location": "La Honda, California",
-      "remote": false,
-      "source": "Women For Hire- Job Board",
-      "posted": "2026-12-29",
-      "url": "https://jobs.womenforhire.com/job/usa/la-honda-ca/staff-software-engineer-ai-ml-platform-709338/",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Product Engineer - AI/ML",
-      "company": "Stanford Health Care",
-      "location": "Loma Mar, California",
-      "remote": false,
-      "source": "GetHiredToday | Job Board - Women For Hire",
-      "posted": "2026-12-29",
-      "url": "https://jobs.womenforhire.com/job/usa/loma-mar-ca/product-engineer-ai-ml-825819/",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "AI Engineer - Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
-      "company": "Databricks",
-      "location": "",
-      "remote": false,
-      "source": "Talents By Vaia",
-      "posted": "2026-12-30",
-      "url": "https://talents.vaia.com/companies/databricks/ai-engineer-forward-deployed-engineering-ai-fde-u-s-public-sector-federal-focus-288486768/",
-      "salary": "$182,000 - $250,208 YEAR",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Director, Machine Learning Engineer at Capital One - Mc Lean, Virginia",
-      "company": "Capital One",
-      "location": "McLean, Virginia",
-      "remote": false,
-      "source": "Talent.com",
-      "posted": "2026-12-31",
-      "url": "https://www.talent.com/view?id=649793145962239675",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Lead AI/ML Engineer - Basking Ridge NJ",
-      "company": "Optum",
-      "location": "",
-      "remote": true,
-      "source": "Jobgether",
-      "posted": "2026-12-29",
-      "url": "https://jobgether.com/offer/6b34b35b29a150d735becb28-lead-ai-ml-engineer---remote---basking-ridge-nj",
-      "salary": "$146,000 - $250,000 YEAR",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Machine Learning Engineer",
-      "company": "Adobe",
-      "location": "San Jose, California",
-      "remote": false,
-      "source": "Adobe Careers",
-      "posted": "2026-12-29",
-      "url": "https://careers.adobe.com/us/en/job/R171719/Machine-Learning-Engineer",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Junior Java Developer \u2013 React.js & Spring AI Focus",
-      "company": "SynergisticIT",
-      "location": ", Minnesota",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/junior-java-developer-reactjs-spring-ai-focus-synergisticit-twin-cities--ss-us-vhm5vm",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "AI & GPU Performance Engineer \u2014 New Grad",
-      "company": "NVIDIA Corporation",
-      "location": "Chicago, Illinois",
-      "remote": false,
-      "source": "Learn4Good",
-      "posted": "2026-12-30",
-      "url": "https://www.learn4good.com/jobs/chicago/illinois/info_technology/5770865574/e/",
-      "salary": "$120,000 - $299,000 YEAR",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Site Reliability Consultant",
-      "company": "Pythian",
-      "location": "New York, New York",
-      "remote": false,
-      "source": "Talent.com",
-      "posted": "2026-12-31",
-      "url": "https://www.talent.com/view?id=651869260355865833",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "AI/ML Device Modeling Engineer",
-      "company": "GLOBALFOUNDRIES",
-      "location": "Essex Junction, Vermont",
-      "remote": false,
-      "source": "Trabajo.org",
-      "posted": "2026-12-30",
-      "url": "https://us.trabajo.org/job-5381-c0c90fb1aff55bfee98b8c20b3258bcd",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "(USA) Principal, Software Engineer",
-      "company": "Walmart",
-      "location": "Elkins, Arkansas",
-      "remote": false,
-      "source": "ZipRecruiter",
-      "posted": "2026-12-29",
-      "url": "https://www.ziprecruiter.com/c/Walmart/Job/Principal,-Software-Engineer/-in-Elkins,AR?jid=6198387408d1b862",
-      "salary": "$110,000 - $220,000 YEAR",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "AI Operations Engineering Technical Leader",
-      "company": "Cisco",
-      "location": "San Jose, California",
-      "remote": false,
-      "source": "Cisco Careers",
-      "posted": "2026-12-30",
-      "url": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2031218EXTERNALENGLOBAL/AI-Operations-Engineering-Technical-Leader",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Software Engineer, AI Engineering",
-      "company": "Kin Insurance",
-      "location": "",
-      "remote": false,
-      "source": "Talent.com",
-      "posted": "2026-12-29",
-      "url": "https://www.talent.com/view?id=651920237023463938",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Software Engineering Senior Manager-Payments Integration and Orchestration Modernization",
-      "company": "Wells Fargo",
-      "location": "Woodbridge Township, New Jersey",
-      "remote": false,
-      "source": "Leland",
-      "posted": "2026-12-29",
-      "url": "https://www.joinleland.com/jobs/v/c9aa0bc8-21b0-45e4-a596-32ef8bc6d036",
-      "salary": "Not listed",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Senior SWE II - AI Agents & LLM Orchestration at Smartsheet",
-      "company": "Smartsheet",
-      "location": "",
-      "remote": true,
-      "source": "JobLeads",
-      "posted": "2026-12-29",
-      "url": "https://www.jobleads.com/us/job/senior-swe-ii-ai-agents-llm-orchestration-at-smartsheet--united-states--ead4fde18331abdc673560a7c979a88a1",
-      "salary": "$175,000 - $245,000 YEAR",
-      "sponsorship": "yes"
-    },
-    {
-      "title": "Entry Level Data Engineer",
-      "company": "Dev10",
-      "location": "Minneapolis, Minnesota",
-      "remote": false,
-      "source": "Jobright",
-      "posted": "2026-12-31",
-      "url": "https://jobright.ai/jobs/info/6b06672f08cc74812e5e8be7",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
     },
     {
       "title": "Sales Operations Associate, AI & Automation (Entry Level)",
@@ -528,138 +286,6 @@
       "posted": "2026-12-30",
       "url": "https://www.talent.com/view?id=647250984493919009",
       "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Entry Level (Data Analyst/Data Scientist)",
-      "company": "SynergisticIT",
-      "location": "Jersey City, New Jersey",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/entry-level-data-analyst-data-scientist-synergisticit-jersey-city--ss-us-gdotwz",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "data scientist (entry level)",
-      "company": "SynergisticIT",
-      "location": "Dallas, Texas",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/data-scientist-entry-level-synergisticit-dallas--ss-us-1t4mzo4",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Market Research Analyst (Entry-Level / Junior / Associate)",
-      "company": "Cornwall Hospitality Collective",
-      "location": "",
-      "remote": true,
-      "source": "LinkedIn",
-      "posted": "2026-12-31",
-      "url": "https://www.linkedin.com/jobs/view/market-research-analyst-entry-level-junior-associate-at-cornwall-hospitality-collective-4506756346",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Junior Data Scientist with BI Skills",
-      "company": "SynergisticIT",
-      "location": "Coral Gables, Florida",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/junior-data-scientist-with-bi-skills-synergisticit-coral-gables--ss-us-u6581x",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Graduate Intern (year-round) - Power Data Analysis for SI Data Centers",
-      "company": "Nrel",
-      "location": "",
-      "remote": true,
-      "source": "ZipRecruiter",
-      "posted": "2026-12-29",
-      "url": "https://www.ziprecruiter.com/c/nrel/Job/Graduate-Intern-(year-round)-Power-Data-Analysis-for-SI-Data-Centers/-in-Remote,US?jid=ff783f1742cf64ad",
-      "salary": "$44,500 - $71,200 YEAR",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Data Analyst/Engineer - Junior",
-      "company": "SynergisticIT",
-      "location": "San Francisco, California",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/data-analyst-engineer-junior-synergisticit-san-francisco--ss-us-68h9ps",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Contract Analyst (Junior Paralegal)",
-      "company": "Kpler",
-      "location": "",
-      "remote": true,
-      "source": "LinkedIn",
-      "posted": "2026-12-31",
-      "url": "https://www.linkedin.com/jobs/view/contract-analyst-junior-paralegal-at-kpler-4497985555",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "N\u00e3o aplic\u00e1vel 1",
-      "company": "CNH Industrial N.V.",
-      "location": "Phoenix, Arizona",
-      "remote": false,
-      "source": "ZipRecruiter",
-      "posted": "2026-12-29",
-      "url": "https://www.ziprecruiter.com/c/cnh-industrial-n.v./Job/N%C3%A3o-aplic%C3%A1vel-1/-in-Phoenix,AZ?jid=de42bcebb744fa7a",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Junior Java Developer with azure or aws deployment experience/ ML/AI engineer",
-      "company": "SynergisticIT",
-      "location": "San Francisco, California",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/junior-java-developer-with-azure-or-aws-deployment-experience-ml-ai-engineer-synergisticit-san-franc--ss-us-10j7xlm",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Entry-Level Automation Engineer (CI/CD, Jenkins)",
-      "company": "SynergisticIT",
-      "location": "Brooklyn Park, Minnesota",
-      "remote": false,
-      "source": "BeBee",
-      "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/entry-level-automation-engineer-ci-cd-jenkins-synergisticit-brooklyn-park--ss-us-8elu5y",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "GCP AI Engineer",
-      "company": "Aviato Consulting",
-      "location": "New York, New York",
-      "remote": false,
-      "source": "Talent.com",
-      "posted": "2026-12-31",
-      "url": "https://www.talent.com/view?id=651920221145729538",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Remote ML Model Engineer | $80\u2013$140/Hour",
-      "company": "Luca Intini",
-      "location": "",
-      "remote": true,
-      "source": "JobLeads",
-      "posted": "2026-12-29",
-      "url": "https://www.jobleads.com/us/job/remote-ml-model-engineer-80-140-hour--united-states--e99809dbf290c39435c534f710ee96109",
-      "salary": "$110,000 - $193,000 YEAR",
       "sponsorship": "unknown"
     },
     {
@@ -674,114 +300,15 @@
       "sponsorship": "unknown"
     },
     {
-      "title": "Domain Experts - Scientific Computing Specialist",
-      "company": "Turing Enterprises, Inc.",
-      "location": "New York, New York",
-      "remote": false,
-      "source": "Talent.com",
-      "posted": "2026-12-31",
-      "url": "https://www.talent.com/view?id=651869302858517737",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Machine Learning Engineer New Grad Remote",
-      "company": "Quora",
-      "location": "",
-      "remote": true,
-      "source": "Learn4Good",
-      "posted": "2026-12-29",
-      "url": "https://www.learn4good.com/jobs/online_remote/software_development/5766953943/e/",
-      "salary": "$107,660 - $161,700 YEAR",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Quality and Test (QA) - AI Platforms and Agents",
-      "company": "C Infinity",
-      "location": "New York, New York",
-      "remote": false,
-      "source": "Talent.com",
-      "posted": "2026-12-31",
-      "url": "https://www.talent.com/view?id=651920214152645122",
-      "salary": "Not listed",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Scala Software Engineer (Vietnam Eligible)",
-      "company": "Nexus Capital Ib",
-      "location": "",
-      "remote": true,
-      "source": "JobLeads",
-      "posted": "2026-12-31",
-      "url": "https://www.jobleads.com/us/job/scala-software-engineer-vietnam-eligible--united-states--e898cbe4a7e4291b29397b5f07fee49f4",
-      "salary": "$80,000 - $113,000 YEAR",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Software Engineer, AI\u200b/Machine Learning, PhD, Early Career",
-      "company": "Google Inc",
-      "location": "Dallas, Texas",
-      "remote": false,
-      "source": "Learn4Good",
-      "posted": "2026-12-30",
-      "url": "https://www.learn4good.com/jobs/dallas/texas/software_development/5771174387/e/",
-      "salary": "$147,000 - $210,000 YEAR",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Programmer(Entry Level)",
+      "title": "ENTRY LEVEL (Data Analyst/Data Scientist)",
       "company": "SynergisticIT",
-      "location": "Atlanta, Georgia",
+      "location": ", Maine",
       "remote": false,
       "source": "BeBee",
       "posted": "2026-12-31",
-      "url": "https://bebee.com/us/jobs/programmerentry-level-synergisticit-atlanta--ss-us-4sm7wl",
+      "url": "https://bebee.com/us/jobs/entry-level-data-analyst-data-scientist-synergisticit-bangor--ss-us-1xv3q5n",
       "salary": "Not listed",
       "sponsorship": "unknown"
-    },
-    {
-      "title": "SDR / BDR - AI Agent Evaluation",
-      "company": "Confidential",
-      "location": "New York, New York",
-      "remote": false,
-      "source": "Talent.com",
-      "posted": "2026-12-31",
-      "url": "https://www.talent.com/view?id=651920188945664514",
-      "salary": "$55 - $70 HOUR",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Principal Software Engineer: AI\u200b/ML Cybersecurity",
-      "company": "DevConnect",
-      "location": "Houston, Texas",
-      "remote": false,
-      "source": "Learn4Good",
-      "posted": "2026-12-31",
-      "url": "https://www.learn4good.com/jobs/houston/texas/software_development/5776749688/e/",
-      "salary": "$175,000 - $198,000 YEAR",
-      "sponsorship": "unknown"
-    },
-    {
-      "title": "Financial Analyst",
-      "company": "Precise - Int",
-      "location": "New York, New York",
-      "remote": false,
-      "source": "ZipRecruiter",
-      "posted": "2026-12-29",
-      "url": "https://www.ziprecruiter.com/c/Precise/Job/Entry-Level-Financial-Analyst/-in-New-York,NY?jid=9185ab5e687e3090",
-      "salary": "Not listed",
-      "sponsorship": "no"
-    },
-    {
-      "title": "LLM / GenAI Engineer",
-      "company": "Evlo AI",
-      "location": "",
-      "remote": true,
-      "source": "LinkedIn",
-      "posted": "2026-12-31",
-      "url": "https://www.linkedin.com/jobs/view/llm-genai-engineer-at-evlo-ai-4506753272",
-      "salary": "Not listed",
-      "sponsorship": "no"
     }
   ]
 }
